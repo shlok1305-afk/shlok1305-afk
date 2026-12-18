@@ -22,7 +22,6 @@ I’m designing an eight-degree-of-freedom quadruped around an ESP32-S2, eight M
 | **ESP32 Robotic Vehicle** | Wi-Fi-controlled rover with a custom wooden chassis, four geared DC motors, and BTS7960 motor drivers. | [ESP32 vehicle](https://github.com/shlok1305-afk/ESP32-Based-Robotic-Vehicle) |
 | **Raspberry Pi Agricultural Spraying Bot** | Team-built prototype with a Python/Tkinter remote-control interface, CSI camera feedback, DC motor control, and relay-switched pumps. | [Spraying bot](https://github.com/shlok1305-afk/Raspberry-Pi-Agricultural-Spraying-Bot) |
 | **TETRIX PRIZM Robotic Vehicle** | Manually controlled rover with an ultrasonic distance sensor and DC motors, built during the Infosys Maker Lab internship. | [TETRIX vehicle](https://github.com/shlok1305-afk/TETRIX-PRIZM-Based-Robotic-Vehicle) |
-| **TETRIX PRIZM Industrial Robot** | Maker Lab prototype involving mechanical assembly, motor interfacing, and embedded programming. | [Industrial robot](https://github.com/shlok1305-afk/TETRIX-PRIZM-Industrial-Robot) |
 
 ## Technical skills
 
